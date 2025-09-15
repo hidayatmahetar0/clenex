@@ -1,0 +1,29 @@
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# Build artifacts
+build/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Backups and temp
+*.bak
+*.tmp
+*.swp
